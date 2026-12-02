@@ -64,7 +64,7 @@
 - [ ] Appropriate existing labels are applied to this PR
 - [ ] Domain terms match the project's glossary, if any
 - Acceptance criteria and evidence:
-  - [ ] <issue criterion> — <observed result, tested commit, and command or link>
+  - [ ] _Issue criterion_ — _observed result, tested commit, and command or link_
 - [ ] No unrelated changes are included
 - [ ] Tests/proof match the risk and changed behavior
 - [ ] CI-relevant checks are run or intentionally skipped with a reason
