@@ -108,7 +108,7 @@ body:
     id: specs
     attributes:
       label: "Spec details / Implementation + test plan"
-      description: Complete this before routing the issue to implementation. Include enough detail for an implementer and reviewer to agree on done.
+      description: Before routing to implementation, pair each material acceptance criterion with a check and its expected result.
       placeholder: |
         Problem statement:
         - ...
@@ -121,13 +121,13 @@ body:
         - Out of scope:
 
         Acceptance criteria / checklist:
-        - [ ] ...
+        - [ ] Given <scenario>, observe <expected result>.
 
         Implementation constraints:
         - ...
 
         Test plan / proof:
-        - ...
+        - Name the check for each criterion. Use the same check on the base commit and the proposed change. State the failure expected on the base commit.
 
         Dependencies / sub-issues:
         - ...

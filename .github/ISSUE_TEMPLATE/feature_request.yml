@@ -86,7 +86,7 @@ body:
     id: specs
     attributes:
       label: "Spec details / Implementation + test plan"
-      description: Complete this before routing the issue to implementation. Include enough detail for an implementer and reviewer to agree on done.
+      description: Before routing to implementation, pair each material acceptance criterion with a check and its expected result.
       placeholder: |
         Problem statement:
         - ...
@@ -99,13 +99,13 @@ body:
         - Out of scope:
 
         Acceptance criteria / checklist:
-        - [ ] ...
+        - [ ] Given <scenario>, observe <expected result>.
 
         Implementation constraints:
         - ...
 
         Test plan / proof:
-        - ...
+        - Name the test, command, or artifact for each criterion. For a comparison, state the baseline and the target.
 
         Dependencies / sub-issues:
         - ...
