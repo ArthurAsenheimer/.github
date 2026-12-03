@@ -56,13 +56,15 @@
 
 ## Checklist / Acceptance Criteria
 
-<!-- Copy the issue's acceptance criteria and mark completed items. -->
+<!-- For each material acceptance criterion, report what you observed, the tested commit, and a reproducible check or evidence link.
+     For bug fixes, record what the same check showed on the base and PR commits.
+     Check off a criterion when the result meets it. For an outstanding check, write "Not verified" and give the reason. -->
 
 - [ ] Related issue is linked and scope matches the issue
 - [ ] Appropriate existing labels are applied to this PR
 - [ ] Domain terms match the project's glossary, if any
-- [ ] Acceptance criteria from the issue are met:
-  - [ ] ...
+- Acceptance criteria and evidence:
+  - [ ] _Issue criterion_ — _observed result, tested commit, and command or link_
 - [ ] No unrelated changes are included
 - [ ] Tests/proof match the risk and changed behavior
 - [ ] CI-relevant checks are run or intentionally skipped with a reason
