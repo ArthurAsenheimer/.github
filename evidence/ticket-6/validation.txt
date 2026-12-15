@@ -1,0 +1,25 @@
+# Validation transcript for ArthurAsenheimer/.github#6
+Base commit: 37e87b0a8a543448a52f713ef5ae095e2c95beba
+Head commit: 7a1bbc2036496a9920535dbb0f44fa05f1674c26
+
+$ git diff --check 37e87b0a8a543448a52f713ef5ae095e2c95beba..7a1bbc2036496a9920535dbb0f44fa05f1674c26
+exit: 0
+
+$ git diff --name-status 37e87b0a8a543448a52f713ef5ae095e2c95beba..7a1bbc2036496a9920535dbb0f44fa05f1674c26
+M	.github/ISSUE_TEMPLATE/bug_report.yml
+M	.github/ISSUE_TEMPLATE/feature_request.yml
+M	.github/pull_request_template.md
+
+$ sha256sum .github/pull_request_template.md .github/ISSUE_TEMPLATE/*.yml
+1b3b333f6bffac0fb005667ead5ebb82e52fe7133d125e5d38942ae7c933204c  .github/pull_request_template.md
+725e4e1a8bb29f9b98b591646a51eaac2c43aedc77454938c04e341d1b2561b6  .github/ISSUE_TEMPLATE/bug_report.yml
+1f103c6a9dd07cd13a9a6f17ace6b813f47747eb9cb7e00488cb2073caaf91bb  .github/ISSUE_TEMPLATE/config.yml
+8a5bf0e9e8f72bf039e4014f638f966f6636750536b4694d3ff4bf031e1611d9  .github/ISSUE_TEMPLATE/feature_request.yml
+
+$ /usr/bin/python3 validate_templates.py
+PASS .github/ISSUE_TEMPLATE/feature_request.yml: valid YAML (PyYAML 6.0.4), GitHub issue-form schema OK, 11 body items match base structure/required flags, tldr last
+  specs.description: Before routing to implementation, pair each material acceptance criterion with its scenarios, carrying suite, and evidence form.
+PASS .github/ISSUE_TEMPLATE/bug_report.yml: valid YAML (PyYAML 6.0.4), GitHub issue-form schema OK, 13 body items match base structure/required flags, tldr last
+  specs.description: Before routing to implementation, pair each material acceptance criterion with its scenarios, carrying suite, and evidence form.
+PASS .github/pull_request_template.md: exact evidence.md header match, headings=['## What Problem This Solves', '## Description', '## Related Issues', '## Requires Documentation Change', '## Evidence', '## Tests', '## Types of changes', '## Checklist', '## Unexpected changes', '## Implementation Notes', '## TL;DR']
+exit: 0
