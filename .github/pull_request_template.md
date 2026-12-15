@@ -29,19 +29,27 @@
 - [ ] Documentation updated in this PR
 - [ ] Documentation follow-up needed: #
 
-## How has this been tested?
+## Evidence
 
-<!-- List the exact commands you ran and the relevant manual checks. The repository's AGENTS.md or README names its commands. For docs-only or template-only changes, `git diff --check` is the minimum. -->
+<!-- One row per acceptance criterion. Green CI is a precondition, never evidence on its own.
+     - Result: Met, Not met, or `Not verified` with the reason (counts as not met).
+     - Evidence: embed images or GIFs from a named evidence branch that stays after merge (use GIFs rather than video files), or put text evidence (transcripts, data extracts) inline in a collapsed `<details>` block below with the full log linked. Use scratch, fixture, or isolated setups with no credentials or personal data. State the reason if the evidence form differs from the plan.
+     - Tested commit: actual full head SHA (plus base SHA for comparisons and bug fixes; never a placeholder or command). -->
 
-- [ ] Tests:
-- [ ] Static checks (lint, format, types):
-- [ ] Manual verification:
-- [ ] Live proof:
+| Criterion | Result | Evidence | What to look for | How to repeat | Tested commit |
+| --- | --- | --- | --- | --- | --- |
+| _Acceptance criterion_ | _Met / Not met / Not verified (reason)_ | _Embedded artifact or link_ | _One sentence on what the artifact proves_ | _Exact command or steps_ | _Full head SHA (and base SHA if compared)_ |
 
-<!-- Live proof: required when this PR adds or changes a call to an external tool or service that the tests replace with a fake, including its arguments, environment, or session handling. Otherwise write N/A.
-     Run the changed calls once against the real tool, at the minimum supported version, in an isolated setup that cannot write to shared or production state.
-     Record the tool versions, each command with its exit code and result, and that nothing was left behind.
-     If the proof cannot run, write "Blocked:" and the reason; the change then counts as unproven. -->
+## Tests
+
+<!-- List the scenarios added per suite (end-to-end, integration, regression), list unit tests separately, and record the exact commands run (including static checks; the repository's AGENTS.md or README names its commands). Write "None" where a category does not apply. -->
+
+- Scenarios added (by suite):
+  - _Suite_: _scenarios added (standard, edge, failure, or regression cases)_
+- Unit tests:
+  - _None, or pure-logic cases covered_
+- Commands run:
+  - _command_ — _result_
 
 ## Types of changes
 
@@ -54,19 +62,13 @@
 - [ ] New feature
 - [ ] Breaking change
 
-## Checklist / Acceptance Criteria
-
-<!-- For each material acceptance criterion, report what you observed, the tested commit, and a reproducible check or evidence link.
-     For bug fixes, record what the same check showed on the base and PR commits.
-     Check off a criterion when the result meets it. For an outstanding check, write "Not verified" and give the reason. -->
+## Checklist
 
 - [ ] Related issue is linked and scope matches the issue
 - [ ] Appropriate existing labels are applied to this PR
 - [ ] Domain terms match the project's glossary, if any
-- Acceptance criteria and evidence:
-  - [ ] _Issue criterion_ — _observed result, tested commit, and command or link_
 - [ ] No unrelated changes are included
-- [ ] Tests/proof match the risk and changed behavior
+- [ ] Tests and evidence match the risk and changed behavior
 - [ ] CI-relevant checks are run or intentionally skipped with a reason
 - [ ] PR is ready for review; it merges only through the project's gates
 

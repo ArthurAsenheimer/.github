@@ -86,7 +86,7 @@ body:
     id: specs
     attributes:
       label: "Spec details / Implementation + test plan"
-      description: Before routing to implementation, pair each material acceptance criterion with a check and its expected result.
+      description: Before routing to implementation, pair each material acceptance criterion with its scenarios, carrying suite, and evidence form.
       placeholder: |
         Problem statement:
         - ...
@@ -101,11 +101,11 @@ body:
         Acceptance criteria / checklist:
         - [ ] Given <scenario>, observe <expected result>.
 
+        Scenarios and evidence:
+        - For each criterion, name its scenarios (standard, realistic edge, and failure cases), the carrying suite (or documented verification path), and its evidence form. For a comparison, state base and head. Green CI alone is not evidence.
+
         Implementation constraints:
         - ...
-
-        Test plan / proof:
-        - Name the test, command, or artifact for each criterion. For a comparison, state the baseline and the target.
 
         Dependencies / sub-issues:
         - ...
