@@ -1,0 +1,40 @@
+$ git diff --check 2be8341df789ef6587ab793777a4c08c270c2926..b948e3523cbcf3d64b8dddbce068bb668c524341
+exit: 0
+
+$ git diff --name-status 2be8341df789ef6587ab793777a4c08c270c2926..b948e3523cbcf3d64b8dddbce068bb668c524341
+M	.github/pull_request_template.md
+exit: 0
+
+$ sha256sum .github/pull_request_template.md .github/ISSUE_TEMPLATE/*.yml
+6facddf7b9e469888c6b6a641e7c0aba979d567b683d2e990456b848dea5cc3a  .github/pull_request_template.md
+725e4e1a8bb29f9b98b591646a51eaac2c43aedc77454938c04e341d1b2561b6  .github/ISSUE_TEMPLATE/bug_report.yml
+1f103c6a9dd07cd13a9a6f17ace6b813f47747eb9cb7e00488cb2073caaf91bb  .github/ISSUE_TEMPLATE/config.yml
+8a5bf0e9e8f72bf039e4014f638f966f6636750536b4694d3ff4bf031e1611d9  .github/ISSUE_TEMPLATE/feature_request.yml
+exit: 0
+
+$ python3 <gfm + link + neutrality check>
+PASS agent-hub term check: 0 forbidden terms found in .github/pull_request_template.md
+PASS link check (source + GFM HTML): 0 markdown links, 0 non-anchor hrefs (0 broken links)
+PASS GFM structure: <h3>Proof for the captain</h3> (pos 712) before collapsed <details> (pos 1119) containing 6-column table ['Criterion', 'Result', 'Evidence', 'What to look for', 'How to repeat', 'Tested commit']
+PASS H2 sections unchanged: ['What Problem This Solves', 'Description', 'Related Issues', 'Requires Documentation Change', 'Evidence', 'Tests', 'Types of changes', 'Checklist', 'Unexpected changes', 'Implementation Notes', 'TL;DR']
+exit: 0
+
+$ magick identify -format '%f: %wx%h %b stddev=%[fx:standard_deviation]\n' /tmp/t8/pr-template-before-after.png
+pr-template-before-after.png: 1612x352 212067B stddev=0.200328
+exit: 0
+
+$ magick identify -format '%f: %wx%h %b stddev=%[fx:standard_deviation]\n' /tmp/t8/pr-template-after-expanded.png
+pr-template-after-expanded.png: 786x466 181626B stddev=0.169826
+exit: 0
+
+$ magick identify -format '%f: %wx%h %b stddev=%[fx:standard_deviation]\n' /tmp/t8/template-before-full.png
+template-before-full.png: 1562x3552 424061B stddev=0.13653
+exit: 0
+
+$ magick identify -format '%f: %wx%h %b stddev=%[fx:standard_deviation]\n' /tmp/t8/template-after-full.png
+template-after-full.png: 1562x3636 432477B stddev=0.136978
+exit: 0
+
+$ magick compare -metric RMSE /tmp/t8/card-before.png /tmp/t8/card-after-collapsed.png null:
+11214.1 (0.171116)
+exit: 1 (1 = images differ as expected)
