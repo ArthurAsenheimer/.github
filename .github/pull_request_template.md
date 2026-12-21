@@ -33,12 +33,12 @@
 
 ### Proof for the captain
 
-<!-- Per acceptance criterion: a mark (✅ / ❌ / ⚠️), one plain sentence, and the proof visible without a click — before/after images side by side, a silent GIF of about 10 s or less, or a three-line before/after excerpt.
+<!-- Per acceptance criterion: a mark (✅ / ❌ / ⚠️), one plain sentence, and the proof visible without a click — before/after images side by side (with the prototype baseline as a third image when the issue links one), a silent GIF of about 10 s or less, or a three-line before/after excerpt.
      For a change visible on a screen, also link a narrated video that plays with controls (play/pause, seek bar, current/total time) where the project's instructions say, with captions in their own high-contrast bordered strip outside the picture and callouts beside screenshots.
      Media are for the captain only; agents check them by text and never load images or videos into context. -->
 
 - ✅ **_Criterion_:** _One plain sentence on what changed and what the proof shows._
-  - _Inline proof: before/after images side by side, a silent GIF (~10 s or less), or a three-line before/after excerpt._
+  - _Inline proof: before/after images side by side (baseline, after, before when the issue links a prototype baseline), a silent GIF (~10 s or less), or a three-line before/after excerpt._
 - _Narrated video (changes visible on a screen): link to video with player controls._
 
 <details>
@@ -46,7 +46,7 @@
 
 <!-- One row per acceptance criterion. Green CI is a precondition, never evidence on its own.
      - Result: Met, Not met, or `Not verified` with the reason (counts as not met).
-     - Evidence: embed images or short silent GIFs from a named evidence branch that stays after merge, link any narrated video and its text check report, or put text evidence (transcripts, data extracts) inline in a collapsed `<details>` block with the full log linked. Use scratch, fixture, or isolated setups with no credentials or personal data. State the reason if the evidence form differs from the plan.
+     - Evidence: embed images or short silent GIFs from a named evidence branch that stays after merge, give the changed-pixel share of head against each linked prototype baseline, link any narrated video and its text check report, or put text evidence (transcripts, data extracts) inline in a collapsed `<details>` block with the full log linked. Use scratch, fixture, or isolated setups with no credentials or personal data. State the reason if the evidence form differs from the plan.
      - Tested commit: actual full head SHA (plus base SHA for comparisons and bug fixes; never a placeholder or command). -->
 
 | Criterion | Result | Evidence | What to look for | How to repeat | Tested commit |

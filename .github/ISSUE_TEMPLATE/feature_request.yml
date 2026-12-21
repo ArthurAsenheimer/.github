@@ -50,6 +50,18 @@ body:
       required: true
 
   - type: textarea
+    id: visual-reference
+    attributes:
+      label: Visual reference and UX states
+      description: "Required when the request changes what a screen shows or how it reacts to input; otherwise write `Not applicable`. Link the visual reference instead of describing it: a prototype's baseline branch and screen contract, an existing screen to match, or an approved mock. List the UX states and viewports it must cover."
+      placeholder: |
+        Visual reference: <baseline branch and screen contract, screen to match, or mock>
+        UX states: default, loading, empty, error, success, disabled, long content, many items; hover, focus, and active for controls
+        Viewports, theme, and fixture data: ...
+    validations:
+      required: false
+
+  - type: textarea
     id: reproduction
     attributes:
       label: Reproducing the problem / current workflow
