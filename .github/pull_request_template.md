@@ -46,7 +46,7 @@
 
 <!-- One row per acceptance criterion. Green CI is a precondition, never evidence on its own.
      - Result: Met, Not met, or `Not verified` with the reason (counts as not met).
-     - Evidence: embed images or short silent GIFs from a named evidence branch that stays after merge, give the changed-pixel share of head against each linked prototype baseline, link any narrated video and its text check report, or put text evidence (transcripts, data extracts) inline in a collapsed `<details>` block with the full log linked. Use scratch, fixture, or isolated setups with no credentials or personal data. State the reason if the evidence form differs from the plan.
+     - Evidence: embed images or short silent GIFs from a named evidence branch that stays after merge, give the changed-pixel share and the changed regions (each named by its element) of head against each linked prototype baseline, link any narrated video and its text check report, or put text evidence (transcripts, data extracts) inline in a collapsed `<details>` block with the full log linked. Use scratch, fixture, or isolated setups with no credentials or personal data. State the reason if the evidence form differs from the plan.
      - Tested commit: actual full head SHA (plus base SHA for comparisons and bug fixes; never a placeholder or command). -->
 
 | Criterion | Result | Evidence | What to look for | How to repeat | Tested commit |
